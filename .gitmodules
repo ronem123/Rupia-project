@@ -1,0 +1,47 @@
+[submodule "rupia"]
+    path = rupia
+    url = git@github.com-personal:ronem123/ronem123/rupia.git
+
+[submodule "rupia-admin-service"]
+    path = rupia-admin-service
+    url = git@github.com-personal:ronem123/rupia-admin-service.git
+
+[submodule "rupia-auth-service"]
+    path = rupia-auth-service
+    url = git@github.com-personal:ronem123/rupia-auth-service.git
+
+[submodule "rupia-consumer"]
+    path = rupia-consumer
+    url = git@github.com-personal:ronem123/rupia-consumer.git
+
+[submodule "rupia-customer"]
+    path = rupia-customer
+    url = git@github.com-personal:ronem123/rupia-customer-service.git
+
+[submodule "rupia-discovery-server"]
+    path = rupia-discovery-server
+    url = git@github.com-personal:ronem123/rupia-discovery-server.git
+
+[submodule "rupia-front-end"]
+    path = rupia-front-end
+    url = git@github.com-personal:ronem123/rupia-front-end.git
+
+[submodule "rupia-gateway"]
+    path = rupia-gateway
+    url = git@github.com-personal:ronem123/rupia-gateway.git
+
+[submodule "rupia-kafa-event"]
+    path = rupia-kafa-event
+    url = git@github.com-personal:ronem123/rupia-kafka-event.git
+
+[submodule "rupia-security-lib"]
+    path = rupia-security-lib
+    url = git@github.com-personal:ronem123/rupia-security-lib.git
+
+[submodule "rupia-transaction-service"]
+    path = rupia-transaction-service
+    url = git@github.com-personal:ronem123/rupia-transaction-service.git
+
+[submodule "rupia-wallet-service"]
+    path = rupia-wallet-service
+    url = git@github.com-personal:ronem123/rupia-wallet-service.git
